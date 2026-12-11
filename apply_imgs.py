@@ -4,8 +4,10 @@ SITE = 'https://mattsue1003.github.io/cfad-brain-tea-fitness/'
 PDF = 'cfad-brain-tea-fitness.pdf'
 s = open('src-v4-backup.html', encoding='utf-8').read()
 s = s.replace('let lo=base*0.7','let lo=base*0.5')
+s = s.replace('media/book.png" alt="《讓你健康不失智的體智能》書封" style="position:relative;height:700px;max-width:88%;object-fit:contain;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45));transform:rotate(-3deg)',
+              'media/book-cover.jpg" alt="《讓你健康不失智的體智能》書封" class="bookimg" style="position:relative')
 s = s.replace('media/book.jpg" alt="《讓你健康不失智的體智能》書封" style="position:relative;height:640px;border-radius:6px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(-3deg)',
-              'media/book.png" alt="《讓你健康不失智的體智能》書封" style="position:relative;height:700px;max-width:88%;object-fit:contain;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45));transform:rotate(-3deg)')
+              'media/book-cover.jpg" alt="《讓你健康不失智的體智能》書封" class="bookimg" style="position:relative')
 
 SEC = {6: 's06_icebreak', 11: 's11_prevent', 21: 's21_cogni', 36: 's36_class', 54: 's54_together'}
 SPLIT = {14: 's14_hearing', 15: 's15_hearaid', 16: 's16_vessel', 17: 's17_food', 18: 's18_vision',
@@ -62,6 +64,10 @@ CSS = '''
 .slide.sec.haspic .lead{font-size:40px!important}
 .secpic{position:absolute;right:80px;top:190px;width:640px;height:480px;transform:rotate(2deg);background:#fff;padding:14px;border-radius:14px;box-shadow:0 30px 60px -24px rgba(0,0,0,.55)}
 .secpic img{width:100%;height:100%;object-fit:cover;border-radius:8px;display:block}
+.cover .r{flex-direction:column;gap:30px}
+.cover .bookimg{height:690px;width:auto;border-radius:4px 10px 10px 4px;transform:rotate(-2.5deg);box-shadow:inset 6px 0 10px -4px rgba(0,0,0,.35),10px 10px 0 -2px #f4efe4,12px 12px 0 -2px rgba(0,0,0,.12),20px 20px 0 -4px #ebe4d4,0 40px 60px -20px rgba(0,0,0,.65)}
+.cover .bookcap{position:relative;color:#fff;font:700 26px/1.3 var(--sans);letter-spacing:.06em;opacity:.92}
+.cover .bookcap small{display:block;font-weight:400;font-size:20px;opacity:.8;text-align:center;margin-top:4px}
 .takeaway{display:flex;align-items:center;gap:24px;margin-top:20px}
 .takeaway .qr{display:block;width:150px;height:150px;background:#fff;padding:8px;border-radius:10px;box-shadow:0 10px 24px -14px rgba(0,0,0,.5)}
 .takeaway .qr svg{width:100%;height:100%;display:block}
@@ -72,5 +78,7 @@ CSS = '''
 @media print{.takeaway .dl{display:none}}
 '''
 head = head.replace('</style>', CSS + '</style>', 1)
-open('src.html', 'w', encoding='utf-8').write(head + ''.join(slides))
+_out = head + ''.join(slides)
+_out = _out.replace('class="bookimg" style="position:relative">', 'class="bookimg" style="position:relative">\n    <div class="bookcap">鍾孟修 著《讓你健康不失智的體智能》<small>今天講座內容的完整版，都在這本書裡</small></div>', 1)
+open('src.html', 'w', encoding='utf-8').write(_out)
 print('ok')
