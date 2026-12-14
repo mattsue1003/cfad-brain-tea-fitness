@@ -212,6 +212,21 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 /* zoom */
 #zoom{position:absolute;inset:0;z-index:40;display:none;align-items:center;justify-content:center;background:rgba(15,20,35,.82);padding:50px 70px}
 #zoom.on{display:flex}
+#zin.cl{align-items:center;justify-content:center;padding:0;background:transparent;overflow:visible}
+#zin.cl .zw{display:block!important;flex:none;transform-origin:center center}
+.zhold{outline:4px solid var(--rose);outline-offset:4px;transition:outline .45s}
+.lead,.rule,.bubble,.step,.lv .h,.menu,.risk,.bars{cursor:zoom-in}
+.slide{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#zin .zt{font:700 var(--fs)/1.55 var(--sans);color:var(--ink);text-align:center}
+#zin .zt *{font-size:inherit}
+.myth .q{font-size:var(--qf,40px)!important}
+.qz .myth .a{font-size:var(--qa,32px)}
+.qz .myth{min-height:0;padding:20px 28px;gap:10px}
+.qz .myth .q{line-height:1.35}
+.qz.two .myth{position:relative;justify-content:flex-start}
+.qz.two .myth .q{padding-right:210px}
+.qz.two .myth button{position:absolute;right:20px;top:20px}
+
 #zin{width:100%;height:100%;background:var(--card);border-radius:16px;padding:56px 70px;display:flex;flex-direction:column;justify-content:space-evenly;gap:20px;overflow:hidden;cursor:zoom-out;color:var(--ink)}
 #zin>*{flex:none}
 #zx{position:absolute;right:30px;top:24px;font:700 22px var(--sans);background:#fff;border:0;border-radius:999px;padding:12px 22px;cursor:pointer}
@@ -246,6 +261,9 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 .cover .bookimg{height:690px;width:auto;border-radius:4px 10px 10px 4px;transform:rotate(-2.5deg);box-shadow:inset 6px 0 10px -4px rgba(0,0,0,.35),10px 10px 0 -2px #f4efe4,12px 12px 0 -2px rgba(0,0,0,.12),20px 20px 0 -4px #ebe4d4,0 40px 60px -20px rgba(0,0,0,.65)}
 .cover .bookcap{position:relative;color:#fff;font:700 26px/1.3 var(--sans);letter-spacing:.06em;opacity:.92}
 .cover .bookcap small{display:block;font-weight:400;font-size:20px;opacity:.8;text-align:center;margin-top:4px}
+.sticker{position:absolute;right:70px;top:46px;width:360px;height:240px;background:#fff;padding:8px;border-radius:8px;box-shadow:0 18px 34px -18px rgba(0,0,0,.5);transform:rotate(2.5deg);z-index:2}
+.sticker img{width:100%;height:100%;object-fit:cover;border-radius:4px;display:block}
+.hasstk>h2,.hasstk>.kick{max-width:calc(100% - 420px)}
 .takeaway{display:flex;align-items:center;gap:24px;margin-top:20px}
 .takeaway .qr{display:block;width:150px;height:150px;background:#fff;padding:8px;border-radius:10px;box-shadow:0 10px 24px -14px rgba(0,0,0,.5)}
 .takeaway .qr svg{width:100%;height:100%;display:block}
@@ -339,11 +357,11 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide sun" data-title="開始前：三個安全約定">
   <div class="kick">開始之前</div>
   <h2>三個<em>安全約定</em></h2>
-  <div class="g3">
+  <div class="split"><div class="pic ai"><img src="media/ai/s05_safety.jpg" alt=""></div><div class="g3 stk">
     <div class="card" style="--c:var(--cobalt);--fs:34px"><div class="ic">1</div><div class="t">坐著做就很好</div><div class="d">穿布鞋，不穿拖鞋、不打赤腳；站起來扶椅背</div></div>
     <div class="card" style="--c:var(--rose);--fs:34px"><div class="ic">2</div><div class="t">不痛、不憋氣</div><div class="d">邊做邊數出聲音，就不會憋氣</div></div>
     <div class="card" style="--c:var(--cobalt2);--fs:34px"><div class="ic">3</div><div class="t">喘到說不出話就停</div><div class="d">頭暈、胸悶、膝蓋痛，馬上舉手休息</div></div>
-  </div>
+  </div></div>
 </section>
 
 <!-- ===== 破冰 ===== -->
@@ -522,7 +540,7 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide" data-title="什麼是 Cognicise 體智活動">
   <div class="kick">Combined Physical and Cognitive training</div>
   <h2>什麼是<em>體智活動</em>？</h2>
-  <div class="fill" style="align-items:center;gap:40px">
+  <div class="split"><div class="pic ai"><img src="media/ai/s22_cogni.jpg" alt=""></div><div class="fill stk" style="align-items:center;gap:40px">
     <svg viewBox="0 0 700 420" style="flex:1.2;height:100%;max-height:560px" aria-label="認知與運動交集是體智活動">
       <circle cx="250" cy="200" r="180" fill="#c9536a" opacity=".88"/><circle cx="450" cy="200" r="180" fill="#2b4c9b" opacity=".85"/>
       <text x="190" y="190" text-anchor="middle" font-size="46" font-weight="700" fill="#fff" font-family="LXGW WenKai TC,serif">認知</text>
@@ -533,7 +551,7 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
       <text x="350" y="410" text-anchor="middle" font-size="30" fill="#1f2433">交集：體智活動 Cognicise</text>
     </svg>
     <div class="card" style="flex:1;--fs:32px;align-self:stretch"><div class="t">生活中就有</div><ul><li>做家事：記順序＋動手腳</li><li>逛街：找店、算錢＋走路</li><li>洗澡唱歌：記歌詞＋動作</li></ul></div>
-  </div>
+  </div></div>
 </section>
 
 <section class="slide" data-title="大腦保健體操">
@@ -549,11 +567,11 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide" data-title="為什麼體智活動能提升認知">
   <div class="kick">背後的機轉</div>
   <h2>運動<em>養</em>大腦，動腦<em>鋪</em>路徑</h2>
-  <div class="g3">
+  <div class="split"><div class="pic ai"><img src="media/ai/s24_brain.jpg" alt=""></div><div class="g3 stk">
     <div class="card top" style="--c:var(--rose);--fs:30px"><div class="t">運動 → 生理改變</div><div class="d">血流變好，分泌<b>BDNF 腦源性神經滋養因子</b>，像大腦的肥料</div></div>
     <div class="card top" style="--c:#c98a12;--fs:30px;align-items:center;text-align:center"><div class="big">700</div><div class="t">海馬迴每天新長</div><div class="d">左右各一個<br>大拇指大小</div></div>
     <div class="card top" style="--fs:30px"><div class="t">動腦 → 建立路徑</div><div class="d">新長出的細胞要「用到」才會留下來，連成新的路</div></div>
-  </div>
+  </div></div>
   <p class="src">海馬迴新生神經細胞：Spalding KL 等，2013，Cell 153:1219。照顧海馬迴：運動、休息紓壓、飲食、慢性病控制（健腦下午茶 第六集）。</p>
 </section>
 
@@ -579,16 +597,17 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
   <p class="src">運動 150：國民健康署。運動量與死亡率曲線：Canva 原圖來源為一分鐘健身教室整理。</p>
 </section>
 
-<section class="slide" data-title="走路步數">
+<section class="slide hasstk" data-title="走路步數">
   <div class="kick">走路｜先求有，再求好</div>
   <h2>60 歲以上，每天<em>6,000–8,000 步</em></h2>
   <div class="ladder">
-    <div class="step" style="height:50%;background:#8b93a8"><span>超過就有幫助</span><div class="big">2,000</div><b>先從這裡開始</b></div>
+    <div class="step" style="height:62%;background:#8b93a8"><span>超過就有幫助</span><div class="big">2,000</div><b>先從這裡開始</b></div>
     <div class="step" style="height:76%;background:var(--cobalt)"><span>60 歲以上的建議</span><div class="big">6–8 千</div><b>死亡風險明顯下降</b></div>
     <div class="step" style="height:100%;background:var(--rose)"><span>未滿 60 歲</span><div class="big">8–10 千</div><b>再多好處就持平</b></div>
   </div>
   <p class="lead" style="font-size:28px;color:var(--ink)">和走路速度比較沒關係：走路不用快，每天加起來就算，邊走邊聊天也算數。</p>
   <p class="src">Paluch AE 等，2022，Lancet Public Health 7:e219（15 個世代研究統合）。2,000 步起點：健腦下午茶 第六集。</p>
+  <div class="sticker"><img src="media/ai/s32_dual.jpg" alt=""></div>
 </section>
 
 <section class="slide" data-title="農夫走路">
@@ -648,37 +667,68 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide" data-title="體智活動的三大類型">
   <div class="kick">怎麼組合</div>
   <h2>體智活動的<em>三大類型</em></h2>
-  <div class="g3">
+  <div class="split"><div class="pic ai"><img src="media/ai/s33_types.jpg" alt=""></div><div class="g3 stk">
     <div class="card top" style="--c:var(--rose);--fs:30px"><div class="t">附加型</div><div class="d">運動和題目<b>沒關係</b><br>踏步時念 12 生肖</div></div>
     <div class="card top" style="--c:var(--cobalt);--fs:30px"><div class="t">合併型</div><div class="d">題目就<b>在動作裡</b><br>跳舞記舞步、聽到水果才拉</div></div>
     <div class="card top" style="--c:#c98a12;--fs:30px"><div class="t">交替型</div><div class="d">先動、<b>再想</b><br>坐到站 8 下，再排牌</div></div>
-  </div>
+  </div></div>
   <p class="lead" style="font-size:30px;color:var(--ink)">小測驗：手指操做得出來，就試「一邊動一邊想」；做不太出來，先用交替型，分開做比較有成就感。</p>
 </section>
 
 <section class="slide sun" data-title="負荷要剛好：一次只難一邊">
   <div class="kick">水能載舟，亦能覆舟</div>
   <h2>一次只讓<em>一邊</em>變難</h2>
-  <div class="g2">
+  <div class="split"><div class="pic ai"><img src="media/ai/s34_load.jpg" alt=""></div><div class="g2 stk">
     <div class="card" style="--fs:34px"><div class="t">簡單運動＋主要思考</div><div class="d">坐著踏步（很熟）<br>＋倒著數數字</div></div>
     <div class="card" style="--c:var(--rose);--fs:34px"><div class="t">簡單思考＋主要運動</div><div class="d">念 12 生肖（很熟）<br>＋扶椅站起來</div></div>
-  </div>
+  </div></div>
   <p class="lead" style="color:var(--ink);font-size:32px">兩邊都很難，會一起做不好，甚至跌倒。這不是鼓勵大家分心做事，而是「做得到、有點挑戰」最剛好。</p>
 </section>
 
 <section class="slide" data-title="科學化動腦">
   <div class="kick">動腦也有方法</div>
   <h2>科學化動腦：<em>動手、動口、動腦</em></h2>
-  <div class="g4">
+  <div class="split"><div class="pic ai"><img src="media/ai/s35_handmouth.jpg" alt=""></div><div class="g4 stk">
     <div class="card top" style="--fs:28px"><div class="t">深度思考</div><div class="d">專心做一件事<br>刻意練習、<br>每次進步一點</div></div>
     <div class="card top" style="--c:var(--rose);--fs:28px"><div class="t">連結已知</div><div class="d">新東西接到<br>舊經驗上<br>（以前怎麼做？）</div></div>
     <div class="card top" style="--c:#c98a12;--fs:28px"><div class="t">動手＋動口</div><div class="d">寫字、朗讀<br>算簡單的數學<br>刺激前額葉</div></div>
     <div class="card top" style="--c:var(--cobalt2);--fs:28px"><div class="t">頻率</div><div class="d">每週 3–5 次<br>每次 20–30 分鐘</div></div>
-  </div>
+  </div></div>
   <p class="src">學習三角：刻意練習、微小改進、即時回饋。動手動口動腦：川島隆太 學習療法。</p>
 </section>
 
 <!-- ===== 第三道 一起動 ===== -->
+<section class="slide" data-title="新研究 1：怎麼動最顧大腦">
+  <div class="kick">2020 年後的新研究｜1</div>
+  <h2>怎麼動，<em>最顧大腦？</em></h2>
+  <div class="g3"><div class="card top" style="--c:var(--rose);--fs:26px"><div class="t">每週 150–300 分鐘</div><div class="d">中等強度：微喘、還能說話<br>平衡＋肌力，每週 3 天<br><b>做一點，也比不做好</b></div></div><div class="card top" style="--c:var(--cobalt);--fs:26px"><div class="t">每天多走一點</div><div class="d">約 <b>3,800 步</b>：失智風險少約 1/4<br>約 <b>9,800 步</b>：少約一半<br>走快一點，關聯更強</div></div><div class="card top" style="--c:#c98a12;--fs:26px"><div class="t">邊動邊動腦，效果最好</div><div class="d">運動＋認知<b>同時做</b><br>比只做運動更顧腦<br>（41 個試驗）</div></div></div>
+  <p class="src">Bull 等，2020，Br J Sports Med（WHO 指引）；del Pozo Cruz 等，2022，JAMA Neurol（世代研究，屬關聯）；Gavelin 等，2021，Ageing Res Rev。</p>
+</section>
+<section class="slide" data-title="新研究 2：肌力、輕度、有人帶">
+  <div class="kick">2020 年後的新研究｜2</div>
+  <h2>肌力、輕鬆動、有人帶，<em>都很重要</em></h2>
+  <div class="g3"><div class="card top" style="--c:var(--rose);--fs:26px"><div class="t">肌力訓練最有效</div><div class="d">44 個試驗裡<br><b>阻力訓練</b>對認知效果最好<br>比建議量少，也有幫助</div></div><div class="card top" style="--c:var(--cobalt);--fs:26px"><div class="t">輕鬆動也有效</div><div class="d">匯整 133 篇回顧<br><b>低到中強度</b>效果不輸<br>不用拚到上氣不接下氣</div></div><div class="card top" style="--c:#c98a12;--fs:26px"><div class="t">有人帶、有計畫更好</div><div class="d">2,111 位長者做兩年<br><b>有人帶</b>的組<br>認知進步比自己來的多</div></div></div>
+  <p class="src">Gallardo-Gómez 等，2022，Ageing Res Rev；Singh 等，2025，Br J Sports Med；Baker 等，2025，JAMA（US POINTER）。</p>
+</section>
+<section class="slide" data-title="生活中怎麼做">
+  <div class="kick">把研究帶回家</div>
+  <h2>生活裡，<em>處處是體智活動</em></h2>
+  <div class="g4"><div class="card top" style="--c:var(--rose);--fs:24px"><div class="t">做家事</div><div class="d">常做家事的人<br>失智風險少約 <b>2 成</b><br>掃地、晾衣、煮飯都算</div></div><div class="card top" style="--c:var(--cobalt);--fs:24px"><div class="t">跳舞</div><div class="d">記舞步＋動身體<br>認知分數平均<br>多約 <b>1.6 分</b></div></div><div class="card top" style="--c:#c98a12;--fs:24px"><div class="t">太極拳</div><div class="d">輕度認知障礙也有效<br>累積練超過<br><b>1,500 分鐘</b>更好</div></div><div class="card top" style="--c:#8a7bb8;--fs:24px"><div class="t">快走＋聊天</div><div class="d">邊走邊數數、接龍<br>說說路上看到什麼<br>就是<b>邊動邊動腦</b></div></div></div>
+  <p class="src">Zhu 等，2022，Neurology（50 萬人世代研究）；Hewston 等，2021，Age Ageing；Chen 等，2024，Aging Ment Health。快走＋聊天：依「邊動邊動腦」原理的建議。</p>
+</section>
+<section class="slide" data-title="已經失智，運動還有用嗎">
+  <div class="kick">給已經失智的長輩</div>
+  <h2>已經失智，運動還有用嗎？<em>有！</em></h2>
+  <div class="g4"><div class="card top" style="--c:var(--rose);--fs:24px"><div class="t">認知＋自理</div><div class="d">多元運動<br>整體認知、<b>日常生活能力</b><br>都會進步</div></div><div class="card top" style="--c:var(--cobalt);--fs:24px"><div class="t">做多少</div><div class="d">每週 <b>3–4 次</b><br>每次 30–45 分鐘<br>持續 12 週以上</div></div><div class="card top" style="--c:#c98a12;--fs:24px"><div class="t">情緒和行為</div><div class="d">運動＋常規照護<br>對躁動、焦慮等症狀<br><b>排名第一</b>（43 個試驗）</div></div><div class="card top" style="--c:#8a7bb8;--fs:24px"><div class="t">跌倒</div><div class="d">平衡變好、<b>比較不怕跌</b><br>跌倒次數能不能減少<br>研究還不一致</div></div></div>
+  <p class="src">Yan 等，2023，Arch Phys Med Rehabil；Zhou 等，2022，Int J Environ Res Public Health（阿茲海默症）；Yin 等，2024，Int J Ment Health Nurs；Racey 等，2021，BMC Geriatr。</p>
+</section>
+<section class="slide" data-title="陪失智長輩運動：五個小撇步">
+  <div class="kick">家人帶著做</div>
+  <h2>陪失智長輩運動：<em>五個小撇步</em></h2>
+  <div class="g5"><div class="card top" style="--c:var(--rose);--fs:26px"><div class="t">有人陪</div><div class="d">在旁邊<br>一起做<br>不只是看</div></div><div class="card top" style="--c:var(--cobalt);--fs:26px"><div class="t">簡單重複</div><div class="d">同一套動作<br>每天做<br>一樣的</div></div><div class="card top" style="--c:#c98a12;--fs:26px"><div class="t">坐著也行</div><div class="d">椅子靠牆<br>有扶手<br>更安心</div></div><div class="card top" style="--c:#8a7bb8;--fs:26px"><div class="t">配老歌</div><div class="d">熟悉的音樂<br>帶出節奏<br>和心情</div></div><div class="card top" style="--c:var(--cobalt2);--fs:26px"><div class="t">一次一個</div><div class="d">先示範<br>再說口令<br>一次一步</div></div></div>
+  <p class="lead" style="font-size:28px;color:var(--ink)">做錯沒關係，笑一笑再來；累了就休息，明天再做。</p>
+  <p class="src">臨床帶領經驗整理，不是研究結論。</p>
+</section>
 <section class="slide blue sec haspic" data-title="第三道：一起動">
   <div class="kick">第三道</div>
   <h1 style="font-size:110px">一起<em style="font-style:normal;color:var(--sun)">動</em>起來</h1>
@@ -718,11 +768,11 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide" data-title="四肢協調操">
   <div class="kick">四肢協調操｜體智任務設計應用</div>
   <h2>前後畫圓，<em>一前一後</em></h2>
-  <div class="g3">
+  <div class="split"><div class="pic ai"><img src="media/ai/s40_limbs.jpg" alt=""></div><div class="g3 stk">
     <div class="card top" style="--fs:30px"><div class="ic">1</div><div class="t">兩手一起</div><div class="d">雙手往前畫圓<br>再往後畫圓</div></div>
     <div class="card top" style="--c:var(--rose);--fs:30px"><div class="ic">2</div><div class="t">一前一後</div><div class="d">左手往前、右手往後<br>喊「換」就交換</div></div>
     <div class="card top" style="--c:#c98a12;--fs:30px"><div class="ic">3</div><div class="t">＋下肢動作</div><div class="d">坐著踏步<br>手繼續畫圓</div></div>
-  </div>
+  </div></div>
   <p class="lead" style="font-size:28px">做不出來很正常，笑一笑再來。先做到第 1 步就很棒。</p>
 </section>
 
@@ -773,13 +823,25 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
   <p class="src" style="font-size:22px">腳步不穩，就退回上一格。給長輩選擇，比幫他決定更有動力。</p>
 </section>
 
+<section class="slide" data-title="跟著影片做：健腦手指操">
+  <div class="kick">一起動｜跟著影片做</div>
+  <h2>健腦手指操：畫面比什麼，<em>兩隻手就跟著比</em></h2>
+  <div class="game" style="grid-template-columns:1fr 400px">
+    <div class="vid" style="background:#000 url(media/fingervideo.jpg) center/cover"><iframe src="https://www.youtube-nocookie.com/embed/1zIEGxapySE?rel=0&amp;playsinline=1" title="健腦手指操" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="width:100%;height:100%;border:0;display:block"></iframe></div>
+    <div style="display:flex;flex-direction:column;gap:18px;min-height:0">
+      <a class="lk big" style="flex:1" href="https://www.youtube.com/watch?v=1zIEGxapySE" target="_blank" rel="noopener"><span class="qr" style="width:190px;height:190px">{{QR:https://www.youtube.com/watch?v=1zIEGxapySE}}</span><b>健腦手指操</b><span class="go">回家跟著做 ↗</span></a>
+      <div class="card top" style="--c:var(--rose);--fs:26px;flex:0 0 220px"><div class="t">帶領小提醒</div><div class="d">兩手同時比，錯了笑一笑<br>每天 2 分鐘</div></div>
+    </div>
+  </div>
+  <p class="src">鍾孟修 職能治療師 YouTube 頻道〈健腦手指操〉，1 分 51 秒。</p>
+</section>
 <section class="slide sun" data-title="中場休息">
   <div class="kick">14:50</div>
   <h1 style="font-size:120px">中場休息 <span class="num" style="color:var(--cobalt2)">10</span> 分鐘</h1>
-  <div class="fill" style="align-items:center;gap:60px">
+  <div class="split"><div class="pic ai"><img src="media/ai/s44_tea.jpg" alt=""></div><div class="fill stk" style="align-items:center;gap:60px">
     <p class="lead" style="color:var(--ink);font-size:52px;flex:1;line-height:1.6">喝一口茶、上個廁所、<br>跟旁邊的人說說：剛剛哪個動作最好玩？</p>
     <div class="timer" style="flex-direction:column"><div class="tdisp" id="brk">10:00</div><button class="btn" id="brkGo">開始倒數</button></div>
-  </div>
+  </div></div>
 </section>
 
 <section class="slide" data-title="超慢跑與猿猴式超慢跑">
@@ -857,11 +919,11 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide" data-title="要進步，就要有一點挑戰">
   <div class="kick">先求有，再求好</div>
   <h2>要進步，就要<em>有一點挑戰</em></h2>
-  <div class="g3">
+  <div class="split"><div class="pic ai"><img src="media/ai/s52_progress.jpg" alt=""></div><div class="g3 stk">
     <div class="card top" style="--fs:32px"><div class="t">時間慢慢拉長</div><div class="d">15 分鐘 → 20 分鐘<br>走 5 分鐘就喘？<br>分成幾段也可以</div></div>
     <div class="card top" style="--c:var(--rose);--fs:32px"><div class="t">重量慢慢增加</div><div class="d">彈力帶換緊一點<br>坐到站多做幾下<br>大腿有力，膝蓋更舒服</div></div>
     <div class="card top" style="--c:#c98a12;--fs:32px"><div class="t">一直做會的</div><div class="d">很安全，但<br>進步比較慢<br>每週加一點點</div></div>
-  </div>
+  </div></div>
   <p class="src">出處：健腦下午茶 第六集〈身體運動〉，鍾孟修 × 陳俊佑 社工主任</p>
 </section>
 
@@ -896,11 +958,11 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide" data-title="避免挫折與受傷">
   <div class="kick">剛剛好的挑戰</div>
   <h2>不挫折、不受傷，<em>三個原則</em></h2>
-  <div class="g3">
+  <div class="split"><div class="pic ai"><img src="media/ai/s56_safe.jpg" alt=""></div><div class="g3 stk">
     <div class="card" style="--fs:32px"><div class="ic">1</div><div class="t">安全第一</div><div class="d">椅子靠牆、地面淨空<br>穿止滑鞋、燈要夠亮</div></div>
     <div class="card" style="--c:var(--rose);--fs:32px"><div class="ic">2</div><div class="t">循序漸進</div><div class="d">今天做得到的<br>明天多一點點</div></div>
     <div class="card" style="--c:#c98a12;--fs:32px"><div class="ic">3</div><div class="t">適度挑戰</div><div class="d">做得到、有點難<br>做錯就笑一笑、退一級</div></div>
-  </div>
+  </div></div>
 </section>
 
 <section class="slide" data-title="走路很無聊，所以要有目的地">
@@ -917,10 +979,10 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide sun" data-title="從他想做的事出發">
   <div class="kick">讓他願意一直動</div>
   <h2>從<em>他想做的事</em>出發</h2>
-  <div class="fill" style="align-items:center;gap:50px">
+  <div class="split"><div class="pic ai"><img src="media/ai/s58_hobby.jpg" alt=""></div><div class="fill stk" style="align-items:center;gap:50px">
     <div class="bubble" style="flex:1.3">「爸，你不是想回老家看看嗎？我們每天走一走，腳有力就帶你回去。」</div>
     <div class="card" style="flex:1;align-self:stretch;--fs:34px"><div class="t">家人可以這樣做</div><ul><li>給選擇：要走路還是跳舞？</li><li>一起做，不只在旁邊看</li><li>做完說：「你今天好棒」</li><li>家人要上班，就請居服員陪</li></ul></div>
-  </div>
+  </div></div>
 </section>
 
 <section class="slide" data-title="回家菜單：每天 10 分鐘">
@@ -938,6 +1000,18 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
   <p class="src" style="font-size:22px">點一下那一天就會打勾。每年記得：耳鼻喉科聽力、眼科、成人健檢的 LDL。</p>
 </section>
 
+<section class="slide blue" data-title="迷思破解 1">
+  <div class="kick">迷思破解｜先舉手：○ 還是 ✗？</div>
+  <h2>這些說法，<em>對不對？</em></h2>
+  <div class="qz two" style="grid-template-columns:repeat(2,1fr);grid-template-rows:1fr 1fr;--qf:44px;--qa:30px"><div class="qc myth"><div class="q">年紀大了，不能做重量訓練。</div><div class="a">✗ 錯！重量訓練能改善長輩的認知，認知退化的長輩也有效。</div><button class="btn alt" data-qa>看答案</button></div><div class="qc myth"><div class="q">玩大腦訓練 App，就能預防失智。</div><div class="a">✗ 錯！剛練完會小進步，但一年後就看不到效果。</div><button class="btn alt" data-qa>看答案</button></div><div class="qc myth"><div class="q">一定要走到一萬步才有用。</div><div class="a">✗ 錯！每天約 3,800 步，失智風險就少約 1/4。</div><button class="btn alt" data-qa>看答案</button></div><div class="qc myth"><div class="q">運動要一次做滿 30 分鐘才算。</div><div class="a">✗ 錯！做一點也比不做好，分段累積就算。</div><button class="btn alt" data-qa>看答案</button></div></div>
+  <p class="src">Coelho-Junior 等，2022，Aging Ment Health；Gates 等，2020，Cochrane；del Pozo Cruz 等，2022，JAMA Neurol；Bull 等，2020，Br J Sports Med（WHO）。</p>
+</section>
+<section class="slide blue" data-title="迷思破解 2">
+  <div class="kick">迷思破解｜先舉手：○ 還是 ✗？</div>
+  <h2>再來三題，<em>對不對？</em></h2>
+  <div class="qz" style="--qf:52px;--qa:36px"><div class="qc myth"><div class="q">慢跑一定會傷膝蓋。</div><div class="a">✗ 不一定！跑完軟骨變化小而短暫；膝蓋已經痛，先問醫師。</div><button class="btn alt" data-qa>看答案</button></div><div class="qc myth"><div class="q">失智了，最好少動，免得跌倒。</div><div class="a">✗ 錯！運動讓平衡變好、自理進步；有人陪著做就好。</div><button class="btn alt" data-qa>看答案</button></div><div class="qc myth"><div class="q">做家事、跳舞，也算在顧大腦。</div><div class="a">○ 對！常做家事的人失智風險較低，跳舞也能提升認知。</div><button class="btn alt" data-qa>看答案</button></div></div>
+  <p class="src">Coburn 等，2023，Osteoarthritis Cartilage（證據有限、非長者研究）；Yan 等，2023；Racey 等，2021；Zhu 等，2022；Hewston 等，2021。</p>
+</section>
 <section class="slide blue" data-title="快問快答">
   <div class="kick">快問快答</div>
   <h2>考考大家，<em>答對有掌聲</em></h2>
@@ -1021,13 +1095,32 @@ document.fonts&&document.fonts.ready.then(()=>fitSlide(S[cur]));
 
 const zoom=document.getElementById('zoom'),zin=document.getElementById('zin'),ov=document.getElementById('ov');
 let zc=null;
-function openZoom(c){zc=c;zin.innerHTML='';[...c.children].forEach(x=>zin.appendChild(x.cloneNode(true)));
+function openZoom(c){if(!c.matches('.card'))return openClone(c);zin.classList.remove('cl');zc=c;zin.innerHTML='';[...c.children].forEach(x=>zin.appendChild(x.cloneNode(true)));
   zin.style.setProperty('--c',getComputedStyle(c).getPropertyValue('--c')||'var(--cobalt)');zoom.classList.add('on');
   zin.style.setProperty('--fs','40px');let lo=30,hi=110;const ok=()=>zin.scrollHeight<=zin.clientHeight+1&&zin.scrollWidth<=zin.clientWidth+1;
   for(let i=0;i<10;i++){const m=(lo+hi)/2;zin.style.setProperty('--fs',m+'px');ok()?lo=m:hi=m;}zin.style.setProperty('--fs',lo+'px');}
 function closeZoom(){zoom.classList.remove('on');zc=null;}
-function stepZoom(d){const cs=[...S[cur].querySelectorAll('.card')];const k=cs.indexOf(zc)+d;if(cs[k])openZoom(cs[k]);}
-stage.addEventListener('click',e=>{const c=e.target.closest('.card');if(c&&!zoom.contains(c)&&!e.target.closest('a,button'))openZoom(c);});
+const ZSEL='.card,.lead,.rule,.bubble,.step,.lv .h,.lovecard,.qc,.day,.cell,.menu,.risk,.bars,.callbox,.pcard,.myth';
+const ZCLICK='.card,.lead,.rule,.bubble,.step,.lv .h,.menu,.risk,.bars';
+function zItems(){return [...S[cur].querySelectorAll(ZSEL)].filter(x=>!x.parentElement.closest(ZSEL)||x.matches('.card'));}
+function openClone(c){zc=c;zin.classList.add('cl');zin.innerHTML='';zoom.classList.add('on');
+  if(c.matches('.lead,.rule,.bubble,.lv .h')){zin.classList.remove('cl');zin.innerHTML='<div class="zt">'+c.innerHTML+'</div>';zoom.classList.add('on');zin.style.setProperty('--fs','40px');let lo=30,hi=120;const ok=()=>zin.scrollHeight<=zin.clientHeight+1&&zin.scrollWidth<=zin.clientWidth+1;for(let i=0;i<10;i++){const m=(lo+hi)/2;zin.style.setProperty('--fs',m+'px');ok()?lo=m:hi=m;}zin.style.setProperty('--fs',lo+'px');return;}
+  const pc=c.parentElement,w=document.createElement('div');w.className=(pc.matches('.slide')?'':pc.className.replace(/\bon\b/,''))+' zw';const k=c.cloneNode(true);
+  Object.assign(k.style,{width:c.offsetWidth+'px',height:c.offsetHeight+'px',position:'relative',left:'auto',top:'auto',transform:'none',animation:'none',margin:'0'});
+  w.appendChild(k);zin.appendChild(w);
+  const sc=Math.min((zin.clientWidth-60)/c.offsetWidth,(zin.clientHeight-60)/c.offsetHeight,3.2);
+  Object.assign(w.style,{width:c.offsetWidth+'px',height:c.offsetHeight+'px',transform:'scale('+sc+')'});}
+function stepZoom(d){const cs=zItems();const k=cs.indexOf(zc)+d;if(cs[k])openZoom(cs[k]);}
+let lp=null,lpFired=false,lpX=0,lpY=0;
+const unhold=()=>{clearTimeout(lp);document.querySelectorAll('.zhold').forEach(x=>x.classList.remove('zhold'));};
+stage.addEventListener('pointerdown',e=>{if(zoom.contains(e.target))return;const c=e.target.closest(ZSEL);if(!c||e.target.closest('a,button'))return;
+  lpFired=false;lpX=e.clientX;lpY=e.clientY;c.classList.add('zhold');clearTimeout(lp);lp=setTimeout(()=>{lpFired=true;c.classList.remove('zhold');openZoom(c);},450);});
+['pointerup','pointercancel','pointerleave'].forEach(t=>stage.addEventListener(t,unhold));
+stage.addEventListener('pointermove',e=>{if(Math.hypot(e.clientX-lpX,e.clientY-lpY)>12)unhold();});
+stage.addEventListener('click',e=>{if(lpFired){lpFired=false;e.stopPropagation();e.preventDefault();}},true);
+stage.addEventListener('contextmenu',e=>{if(e.target.closest(ZSEL))e.preventDefault();});
+stage.addEventListener('click',e=>{const c=e.target.closest(ZCLICK);if(c&&!zoom.contains(c)&&!e.target.closest('a,button'))openZoom(c);});
+
 zoom.addEventListener('click',closeZoom);
 function toggleOv(){if(ov.classList.toggle('on')){ov.innerHTML=S.map((s,i)=>`<button data-i="${i}" class="${i===cur?'cur':''}"><b>${i+1}</b>${s.dataset.title}</button>`).join('');}}
 ov.addEventListener('click',e=>{const b=e.target.closest('button');if(b){ov.classList.remove('on');go(+b.dataset.i);}});

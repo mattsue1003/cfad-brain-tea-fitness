@@ -5,7 +5,7 @@ const [file, outdir] = process.argv.slice(2);
   const b = await p.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', args: ['--allow-file-access-from-files'] });
   const pg = await b.newPage(); await pg.setViewport({ width: 1600, height: 900, deviceScaleFactor: 1.5 });
   await pg.goto('file://' + file + '#p1', { waitUntil: 'networkidle0', timeout: 30000 });
-  await pg.addStyleTag({ content: '#foot,#bar,.takeaway .dl{display:none!important}' });
+  await pg.addStyleTag({ content: '#foot,#bar,.takeaway .dl,.vid iframe{display:none!important}' });
   await new Promise(r => setTimeout(r, 1500));
   const n = await pg.evaluate(() => document.querySelectorAll('.slide').length);
   for (let i = 0; i < n; i++) {

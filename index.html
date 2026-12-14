@@ -212,6 +212,21 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 /* zoom */
 #zoom{position:absolute;inset:0;z-index:40;display:none;align-items:center;justify-content:center;background:rgba(15,20,35,.82);padding:50px 70px}
 #zoom.on{display:flex}
+#zin.cl{align-items:center;justify-content:center;padding:0;background:transparent;overflow:visible}
+#zin.cl .zw{display:block!important;flex:none;transform-origin:center center}
+.zhold{outline:4px solid var(--rose);outline-offset:4px;transition:outline .45s}
+.lead,.rule,.bubble,.step,.lv .h,.menu,.risk,.bars{cursor:zoom-in}
+.slide{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#zin .zt{font:700 var(--fs)/1.55 var(--sans);color:var(--ink);text-align:center}
+#zin .zt *{font-size:inherit}
+.myth .q{font-size:var(--qf,40px)!important}
+.qz .myth .a{font-size:var(--qa,32px)}
+.qz .myth{min-height:0;padding:20px 28px;gap:10px}
+.qz .myth .q{line-height:1.35}
+.qz.two .myth{position:relative;justify-content:flex-start}
+.qz.two .myth .q{padding-right:210px}
+.qz.two .myth button{position:absolute;right:20px;top:20px}
+
 #zin{width:100%;height:100%;background:var(--card);border-radius:16px;padding:56px 70px;display:flex;flex-direction:column;justify-content:space-evenly;gap:20px;overflow:hidden;cursor:zoom-out;color:var(--ink)}
 #zin>*{flex:none}
 #zx{position:absolute;right:30px;top:24px;font:700 22px var(--sans);background:#fff;border:0;border-radius:999px;padding:12px 22px;cursor:pointer}
@@ -246,6 +261,9 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 .cover .bookimg{height:690px;width:auto;border-radius:4px 10px 10px 4px;transform:rotate(-2.5deg);box-shadow:inset 6px 0 10px -4px rgba(0,0,0,.35),10px 10px 0 -2px #f4efe4,12px 12px 0 -2px rgba(0,0,0,.12),20px 20px 0 -4px #ebe4d4,0 40px 60px -20px rgba(0,0,0,.65)}
 .cover .bookcap{position:relative;color:#fff;font:700 26px/1.3 var(--sans);letter-spacing:.06em;opacity:.92}
 .cover .bookcap small{display:block;font-weight:400;font-size:20px;opacity:.8;text-align:center;margin-top:4px}
+.sticker{position:absolute;right:70px;top:46px;width:360px;height:240px;background:#fff;padding:8px;border-radius:8px;box-shadow:0 18px 34px -18px rgba(0,0,0,.5);transform:rotate(2.5deg);z-index:2}
+.sticker img{width:100%;height:100%;object-fit:cover;border-radius:4px;display:block}
+.hasstk>h2,.hasstk>.kick{max-width:calc(100% - 420px)}
 .takeaway{display:flex;align-items:center;gap:24px;margin-top:20px}
 .takeaway .qr{display:block;width:150px;height:150px;background:#fff;padding:8px;border-radius:10px;box-shadow:0 10px 24px -14px rgba(0,0,0,.5)}
 .takeaway .qr svg{width:100%;height:100%;display:block}
@@ -339,11 +357,11 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide sun" data-title="開始前：三個安全約定">
   <div class="kick">開始之前</div>
   <h2>三個<em>安全約定</em></h2>
-  <div class="g3">
+  <div class="split"><div class="pic ai"><img src="media/ai/s05_safety.jpg" alt=""></div><div class="g3 stk">
     <div class="card" style="--c:var(--cobalt);--fs:34px"><div class="ic">1</div><div class="t">坐著做就很好</div><div class="d">穿布鞋，不穿拖鞋、不打赤腳；站起來扶椅背</div></div>
     <div class="card" style="--c:var(--rose);--fs:34px"><div class="ic">2</div><div class="t">不痛、不憋氣</div><div class="d">邊做邊數出聲音，就不會憋氣</div></div>
     <div class="card" style="--c:var(--cobalt2);--fs:34px"><div class="ic">3</div><div class="t">喘到說不出話就停</div><div class="d">頭暈、胸悶、膝蓋痛，馬上舉手休息</div></div>
-  </div>
+  </div></div>
 </section>
 
 <!-- ===== 破冰 ===== -->
@@ -522,7 +540,7 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide" data-title="什麼是 Cognicise 體智活動">
   <div class="kick">Combined Physical and Cognitive training</div>
   <h2>什麼是<em>體智活動</em>？</h2>
-  <div class="fill" style="align-items:center;gap:40px">
+  <div class="split"><div class="pic ai"><img src="media/ai/s22_cogni.jpg" alt=""></div><div class="fill stk" style="align-items:center;gap:40px">
     <svg viewBox="0 0 700 420" style="flex:1.2;height:100%;max-height:560px" aria-label="認知與運動交集是體智活動">
       <circle cx="250" cy="200" r="180" fill="#c9536a" opacity=".88"/><circle cx="450" cy="200" r="180" fill="#2b4c9b" opacity=".85"/>
       <text x="190" y="190" text-anchor="middle" font-size="46" font-weight="700" fill="#fff" font-family="LXGW WenKai TC,serif">認知</text>
@@ -533,7 +551,7 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
       <text x="350" y="410" text-anchor="middle" font-size="30" fill="#1f2433">交集：體智活動 Cognicise</text>
     </svg>
     <div class="card" style="flex:1;--fs:32px;align-self:stretch"><div class="t">生活中就有</div><ul><li>做家事：記順序＋動手腳</li><li>逛街：找店、算錢＋走路</li><li>洗澡唱歌：記歌詞＋動作</li></ul></div>
-  </div>
+  </div></div>
 </section>
 
 <section class="slide" data-title="大腦保健體操">
@@ -549,11 +567,11 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide" data-title="為什麼體智活動能提升認知">
   <div class="kick">背後的機轉</div>
   <h2>運動<em>養</em>大腦，動腦<em>鋪</em>路徑</h2>
-  <div class="g3">
+  <div class="split"><div class="pic ai"><img src="media/ai/s24_brain.jpg" alt=""></div><div class="g3 stk">
     <div class="card top" style="--c:var(--rose);--fs:30px"><div class="t">運動 → 生理改變</div><div class="d">血流變好，分泌<b>BDNF 腦源性神經滋養因子</b>，像大腦的肥料</div></div>
     <div class="card top" style="--c:#c98a12;--fs:30px;align-items:center;text-align:center"><div class="big">700</div><div class="t">海馬迴每天新長</div><div class="d">左右各一個<br>大拇指大小</div></div>
     <div class="card top" style="--fs:30px"><div class="t">動腦 → 建立路徑</div><div class="d">新長出的細胞要「用到」才會留下來，連成新的路</div></div>
-  </div>
+  </div></div>
   <p class="src">海馬迴新生神經細胞：Spalding KL 等，2013，Cell 153:1219。照顧海馬迴：運動、休息紓壓、飲食、慢性病控制（健腦下午茶 第六集）。</p>
 </section>
 
@@ -579,16 +597,17 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
   <p class="src">運動 150：國民健康署。運動量與死亡率曲線：Canva 原圖來源為一分鐘健身教室整理。</p>
 </section>
 
-<section class="slide" data-title="走路步數">
+<section class="slide hasstk" data-title="走路步數">
   <div class="kick">走路｜先求有，再求好</div>
   <h2>60 歲以上，每天<em>6,000–8,000 步</em></h2>
   <div class="ladder">
-    <div class="step" style="height:50%;background:#8b93a8"><span>超過就有幫助</span><div class="big">2,000</div><b>先從這裡開始</b></div>
+    <div class="step" style="height:62%;background:#8b93a8"><span>超過就有幫助</span><div class="big">2,000</div><b>先從這裡開始</b></div>
     <div class="step" style="height:76%;background:var(--cobalt)"><span>60 歲以上的建議</span><div class="big">6–8 千</div><b>死亡風險明顯下降</b></div>
     <div class="step" style="height:100%;background:var(--rose)"><span>未滿 60 歲</span><div class="big">8–10 千</div><b>再多好處就持平</b></div>
   </div>
   <p class="lead" style="font-size:28px;color:var(--ink)">和走路速度比較沒關係：走路不用快，每天加起來就算，邊走邊聊天也算數。</p>
   <p class="src">Paluch AE 等，2022，Lancet Public Health 7:e219（15 個世代研究統合）。2,000 步起點：健腦下午茶 第六集。</p>
+  <div class="sticker"><img src="media/ai/s32_dual.jpg" alt=""></div>
 </section>
 
 <section class="slide" data-title="農夫走路">
@@ -648,37 +667,68 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide" data-title="體智活動的三大類型">
   <div class="kick">怎麼組合</div>
   <h2>體智活動的<em>三大類型</em></h2>
-  <div class="g3">
+  <div class="split"><div class="pic ai"><img src="media/ai/s33_types.jpg" alt=""></div><div class="g3 stk">
     <div class="card top" style="--c:var(--rose);--fs:30px"><div class="t">附加型</div><div class="d">運動和題目<b>沒關係</b><br>踏步時念 12 生肖</div></div>
     <div class="card top" style="--c:var(--cobalt);--fs:30px"><div class="t">合併型</div><div class="d">題目就<b>在動作裡</b><br>跳舞記舞步、聽到水果才拉</div></div>
     <div class="card top" style="--c:#c98a12;--fs:30px"><div class="t">交替型</div><div class="d">先動、<b>再想</b><br>坐到站 8 下，再排牌</div></div>
-  </div>
+  </div></div>
   <p class="lead" style="font-size:30px;color:var(--ink)">小測驗：手指操做得出來，就試「一邊動一邊想」；做不太出來，先用交替型，分開做比較有成就感。</p>
 </section>
 
 <section class="slide sun" data-title="負荷要剛好：一次只難一邊">
   <div class="kick">水能載舟，亦能覆舟</div>
   <h2>一次只讓<em>一邊</em>變難</h2>
-  <div class="g2">
+  <div class="split"><div class="pic ai"><img src="media/ai/s34_load.jpg" alt=""></div><div class="g2 stk">
     <div class="card" style="--fs:34px"><div class="t">簡單運動＋主要思考</div><div class="d">坐著踏步（很熟）<br>＋倒著數數字</div></div>
     <div class="card" style="--c:var(--rose);--fs:34px"><div class="t">簡單思考＋主要運動</div><div class="d">念 12 生肖（很熟）<br>＋扶椅站起來</div></div>
-  </div>
+  </div></div>
   <p class="lead" style="color:var(--ink);font-size:32px">兩邊都很難，會一起做不好，甚至跌倒。這不是鼓勵大家分心做事，而是「做得到、有點挑戰」最剛好。</p>
 </section>
 
 <section class="slide" data-title="科學化動腦">
   <div class="kick">動腦也有方法</div>
   <h2>科學化動腦：<em>動手、動口、動腦</em></h2>
-  <div class="g4">
+  <div class="split"><div class="pic ai"><img src="media/ai/s35_handmouth.jpg" alt=""></div><div class="g4 stk">
     <div class="card top" style="--fs:28px"><div class="t">深度思考</div><div class="d">專心做一件事<br>刻意練習、<br>每次進步一點</div></div>
     <div class="card top" style="--c:var(--rose);--fs:28px"><div class="t">連結已知</div><div class="d">新東西接到<br>舊經驗上<br>（以前怎麼做？）</div></div>
     <div class="card top" style="--c:#c98a12;--fs:28px"><div class="t">動手＋動口</div><div class="d">寫字、朗讀<br>算簡單的數學<br>刺激前額葉</div></div>
     <div class="card top" style="--c:var(--cobalt2);--fs:28px"><div class="t">頻率</div><div class="d">每週 3–5 次<br>每次 20–30 分鐘</div></div>
-  </div>
+  </div></div>
   <p class="src">學習三角：刻意練習、微小改進、即時回饋。動手動口動腦：川島隆太 學習療法。</p>
 </section>
 
 <!-- ===== 第三道 一起動 ===== -->
+<section class="slide" data-title="新研究 1：怎麼動最顧大腦">
+  <div class="kick">2020 年後的新研究｜1</div>
+  <h2>怎麼動，<em>最顧大腦？</em></h2>
+  <div class="g3"><div class="card top" style="--c:var(--rose);--fs:26px"><div class="t">每週 150–300 分鐘</div><div class="d">中等強度：微喘、還能說話<br>平衡＋肌力，每週 3 天<br><b>做一點，也比不做好</b></div></div><div class="card top" style="--c:var(--cobalt);--fs:26px"><div class="t">每天多走一點</div><div class="d">約 <b>3,800 步</b>：失智風險少約 1/4<br>約 <b>9,800 步</b>：少約一半<br>走快一點，關聯更強</div></div><div class="card top" style="--c:#c98a12;--fs:26px"><div class="t">邊動邊動腦，效果最好</div><div class="d">運動＋認知<b>同時做</b><br>比只做運動更顧腦<br>（41 個試驗）</div></div></div>
+  <p class="src">Bull 等，2020，Br J Sports Med（WHO 指引）；del Pozo Cruz 等，2022，JAMA Neurol（世代研究，屬關聯）；Gavelin 等，2021，Ageing Res Rev。</p>
+</section>
+<section class="slide" data-title="新研究 2：肌力、輕度、有人帶">
+  <div class="kick">2020 年後的新研究｜2</div>
+  <h2>肌力、輕鬆動、有人帶，<em>都很重要</em></h2>
+  <div class="g3"><div class="card top" style="--c:var(--rose);--fs:26px"><div class="t">肌力訓練最有效</div><div class="d">44 個試驗裡<br><b>阻力訓練</b>對認知效果最好<br>比建議量少，也有幫助</div></div><div class="card top" style="--c:var(--cobalt);--fs:26px"><div class="t">輕鬆動也有效</div><div class="d">匯整 133 篇回顧<br><b>低到中強度</b>效果不輸<br>不用拚到上氣不接下氣</div></div><div class="card top" style="--c:#c98a12;--fs:26px"><div class="t">有人帶、有計畫更好</div><div class="d">2,111 位長者做兩年<br><b>有人帶</b>的組<br>認知進步比自己來的多</div></div></div>
+  <p class="src">Gallardo-Gómez 等，2022，Ageing Res Rev；Singh 等，2025，Br J Sports Med；Baker 等，2025，JAMA（US POINTER）。</p>
+</section>
+<section class="slide" data-title="生活中怎麼做">
+  <div class="kick">把研究帶回家</div>
+  <h2>生活裡，<em>處處是體智活動</em></h2>
+  <div class="g4"><div class="card top" style="--c:var(--rose);--fs:24px"><div class="t">做家事</div><div class="d">常做家事的人<br>失智風險少約 <b>2 成</b><br>掃地、晾衣、煮飯都算</div></div><div class="card top" style="--c:var(--cobalt);--fs:24px"><div class="t">跳舞</div><div class="d">記舞步＋動身體<br>認知分數平均<br>多約 <b>1.6 分</b></div></div><div class="card top" style="--c:#c98a12;--fs:24px"><div class="t">太極拳</div><div class="d">輕度認知障礙也有效<br>累積練超過<br><b>1,500 分鐘</b>更好</div></div><div class="card top" style="--c:#8a7bb8;--fs:24px"><div class="t">快走＋聊天</div><div class="d">邊走邊數數、接龍<br>說說路上看到什麼<br>就是<b>邊動邊動腦</b></div></div></div>
+  <p class="src">Zhu 等，2022，Neurology（50 萬人世代研究）；Hewston 等，2021，Age Ageing；Chen 等，2024，Aging Ment Health。快走＋聊天：依「邊動邊動腦」原理的建議。</p>
+</section>
+<section class="slide" data-title="已經失智，運動還有用嗎">
+  <div class="kick">給已經失智的長輩</div>
+  <h2>已經失智，運動還有用嗎？<em>有！</em></h2>
+  <div class="g4"><div class="card top" style="--c:var(--rose);--fs:24px"><div class="t">認知＋自理</div><div class="d">多元運動<br>整體認知、<b>日常生活能力</b><br>都會進步</div></div><div class="card top" style="--c:var(--cobalt);--fs:24px"><div class="t">做多少</div><div class="d">每週 <b>3–4 次</b><br>每次 30–45 分鐘<br>持續 12 週以上</div></div><div class="card top" style="--c:#c98a12;--fs:24px"><div class="t">情緒和行為</div><div class="d">運動＋常規照護<br>對躁動、焦慮等症狀<br><b>排名第一</b>（43 個試驗）</div></div><div class="card top" style="--c:#8a7bb8;--fs:24px"><div class="t">跌倒</div><div class="d">平衡變好、<b>比較不怕跌</b><br>跌倒次數能不能減少<br>研究還不一致</div></div></div>
+  <p class="src">Yan 等，2023，Arch Phys Med Rehabil；Zhou 等，2022，Int J Environ Res Public Health（阿茲海默症）；Yin 等，2024，Int J Ment Health Nurs；Racey 等，2021，BMC Geriatr。</p>
+</section>
+<section class="slide" data-title="陪失智長輩運動：五個小撇步">
+  <div class="kick">家人帶著做</div>
+  <h2>陪失智長輩運動：<em>五個小撇步</em></h2>
+  <div class="g5"><div class="card top" style="--c:var(--rose);--fs:26px"><div class="t">有人陪</div><div class="d">在旁邊<br>一起做<br>不只是看</div></div><div class="card top" style="--c:var(--cobalt);--fs:26px"><div class="t">簡單重複</div><div class="d">同一套動作<br>每天做<br>一樣的</div></div><div class="card top" style="--c:#c98a12;--fs:26px"><div class="t">坐著也行</div><div class="d">椅子靠牆<br>有扶手<br>更安心</div></div><div class="card top" style="--c:#8a7bb8;--fs:26px"><div class="t">配老歌</div><div class="d">熟悉的音樂<br>帶出節奏<br>和心情</div></div><div class="card top" style="--c:var(--cobalt2);--fs:26px"><div class="t">一次一個</div><div class="d">先示範<br>再說口令<br>一次一步</div></div></div>
+  <p class="lead" style="font-size:28px;color:var(--ink)">做錯沒關係，笑一笑再來；累了就休息，明天再做。</p>
+  <p class="src">臨床帶領經驗整理，不是研究結論。</p>
+</section>
 <section class="slide blue sec haspic" data-title="第三道：一起動">
   <div class="kick">第三道</div>
   <h1 style="font-size:110px">一起<em style="font-style:normal;color:var(--sun)">動</em>起來</h1>
@@ -718,11 +768,11 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide" data-title="四肢協調操">
   <div class="kick">四肢協調操｜體智任務設計應用</div>
   <h2>前後畫圓，<em>一前一後</em></h2>
-  <div class="g3">
+  <div class="split"><div class="pic ai"><img src="media/ai/s40_limbs.jpg" alt=""></div><div class="g3 stk">
     <div class="card top" style="--fs:30px"><div class="ic">1</div><div class="t">兩手一起</div><div class="d">雙手往前畫圓<br>再往後畫圓</div></div>
     <div class="card top" style="--c:var(--rose);--fs:30px"><div class="ic">2</div><div class="t">一前一後</div><div class="d">左手往前、右手往後<br>喊「換」就交換</div></div>
     <div class="card top" style="--c:#c98a12;--fs:30px"><div class="ic">3</div><div class="t">＋下肢動作</div><div class="d">坐著踏步<br>手繼續畫圓</div></div>
-  </div>
+  </div></div>
   <p class="lead" style="font-size:28px">做不出來很正常，笑一笑再來。先做到第 1 步就很棒。</p>
 </section>
 
@@ -773,13 +823,25 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
   <p class="src" style="font-size:22px">腳步不穩，就退回上一格。給長輩選擇，比幫他決定更有動力。</p>
 </section>
 
+<section class="slide" data-title="跟著影片做：健腦手指操">
+  <div class="kick">一起動｜跟著影片做</div>
+  <h2>健腦手指操：畫面比什麼，<em>兩隻手就跟著比</em></h2>
+  <div class="game" style="grid-template-columns:1fr 400px">
+    <div class="vid" style="background:#000 url(media/fingervideo.jpg) center/cover"><iframe src="https://www.youtube-nocookie.com/embed/1zIEGxapySE?rel=0&amp;playsinline=1" title="健腦手指操" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="width:100%;height:100%;border:0;display:block"></iframe></div>
+    <div style="display:flex;flex-direction:column;gap:18px;min-height:0">
+      <a class="lk big" style="flex:1" href="https://www.youtube.com/watch?v=1zIEGxapySE" target="_blank" rel="noopener"><span class="qr" style="width:190px;height:190px"><svg  version="1.1" viewBox="0 0 35 35" xmlns="http://www.w3.org/2000/svg"><path d="M1,1H2V2H1zM2,1H3V2H2zM3,1H4V2H3zM4,1H5V2H4zM5,1H6V2H5zM6,1H7V2H6zM7,1H8V2H7zM12,1H13V2H12zM13,1H14V2H13zM15,1H16V2H15zM19,1H20V2H19zM20,1H21V2H20zM21,1H22V2H21zM22,1H23V2H22zM24,1H25V2H24zM27,1H28V2H27zM28,1H29V2H28zM29,1H30V2H29zM30,1H31V2H30zM31,1H32V2H31zM32,1H33V2H32zM33,1H34V2H33zM1,2H2V3H1zM7,2H8V3H7zM12,2H13V3H12zM13,2H14V3H13zM16,2H17V3H16zM19,2H20V3H19zM21,2H22V3H21zM22,2H23V3H22zM27,2H28V3H27zM33,2H34V3H33zM1,3H2V4H1zM3,3H4V4H3zM4,3H5V4H4zM5,3H6V4H5zM7,3H8V4H7zM9,3H10V4H9zM10,3H11V4H10zM11,3H12V4H11zM12,3H13V4H12zM15,3H16V4H15zM16,3H17V4H16zM20,3H21V4H20zM22,3H23V4H22zM23,3H24V4H23zM25,3H26V4H25zM27,3H28V4H27zM29,3H30V4H29zM30,3H31V4H30zM31,3H32V4H31zM33,3H34V4H33zM1,4H2V5H1zM3,4H4V5H3zM4,4H5V5H4zM5,4H6V5H5zM7,4H8V5H7zM9,4H10V5H9zM10,4H11V5H10zM11,4H12V5H11zM13,4H14V5H13zM19,4H20V5H19zM22,4H23V5H22zM24,4H25V5H24zM25,4H26V5H25zM27,4H28V5H27zM29,4H30V5H29zM30,4H31V5H30zM31,4H32V5H31zM33,4H34V5H33zM1,5H2V6H1zM3,5H4V6H3zM4,5H5V6H4zM5,5H6V6H5zM7,5H8V6H7zM9,5H10V6H9zM11,5H12V6H11zM14,5H15V6H14zM15,5H16V6H15zM16,5H17V6H16zM17,5H18V6H17zM18,5H19V6H18zM21,5H22V6H21zM23,5H24V6H23zM27,5H28V6H27zM29,5H30V6H29zM30,5H31V6H30zM31,5H32V6H31zM33,5H34V6H33zM1,6H2V7H1zM7,6H8V7H7zM9,6H10V7H9zM11,6H12V7H11zM12,6H13V7H12zM13,6H14V7H13zM14,6H15V7H14zM15,6H16V7H15zM18,6H19V7H18zM20,6H21V7H20zM23,6H24V7H23zM24,6H25V7H24zM25,6H26V7H25zM27,6H28V7H27zM33,6H34V7H33zM1,7H2V8H1zM2,7H3V8H2zM3,7H4V8H3zM4,7H5V8H4zM5,7H6V8H5zM6,7H7V8H6zM7,7H8V8H7zM9,7H10V8H9zM11,7H12V8H11zM13,7H14V8H13zM15,7H16V8H15zM17,7H18V8H17zM19,7H20V8H19zM21,7H22V8H21zM23,7H24V8H23zM25,7H26V8H25zM27,7H28V8H27zM28,7H29V8H28zM29,7H30V8H29zM30,7H31V8H30zM31,7H32V8H31zM32,7H33V8H32zM33,7H34V8H33zM9,8H10V9H9zM11,8H12V9H11zM12,8H13V9H12zM13,8H14V9H13zM15,8H16V9H15zM17,8H18V9H17zM20,8H21V9H20zM21,8H22V9H21zM22,8H23V9H22zM23,8H24V9H23zM24,8H25V9H24zM1,9H2V10H1zM3,9H4V10H3zM4,9H5V10H4zM5,9H6V10H5zM6,9H7V10H6zM7,9H8V10H7zM10,9H11V10H10zM11,9H12V10H11zM13,9H14V10H13zM14,9H15V10H14zM15,9H16V10H15zM18,9H19V10H18zM20,9H21V10H20zM23,9H24V10H23zM24,9H25V10H24zM27,9H28V10H27zM28,9H29V10H28zM29,9H30V10H29zM30,9H31V10H30zM31,9H32V10H31zM1,10H2V11H1zM3,10H4V11H3zM4,10H5V11H4zM6,10H7V11H6zM9,10H10V11H9zM10,10H11V11H10zM11,10H12V11H11zM12,10H13V11H12zM14,10H15V11H14zM15,10H16V11H15zM17,10H18V11H17zM18,10H19V11H18zM19,10H20V11H19zM20,10H21V11H20zM21,10H22V11H21zM23,10H24V11H23zM24,10H25V11H24zM27,10H28V11H27zM28,10H29V11H28zM30,10H31V11H30zM31,10H32V11H31zM32,10H33V11H32zM33,10H34V11H33zM3,11H4V12H3zM6,11H7V12H6zM7,11H8V12H7zM8,11H9V12H8zM9,11H10V12H9zM10,11H11V12H10zM12,11H13V12H12zM13,11H14V12H13zM14,11H15V12H14zM15,11H16V12H15zM16,11H17V12H16zM17,11H18V12H17zM18,11H19V12H18zM23,11H24V12H23zM25,11H26V12H25zM29,11H30V12H29zM31,11H32V12H31zM32,11H33V12H32zM2,12H3V13H2zM3,12H4V13H3zM5,12H6V13H5zM6,12H7V13H6zM8,12H9V13H8zM10,12H11V13H10zM11,12H12V13H11zM12,12H13V13H12zM14,12H15V13H14zM18,12H19V13H18zM19,12H20V13H19zM20,12H21V13H20zM21,12H22V13H21zM24,12H25V13H24zM26,12H27V13H26zM29,12H30V13H29zM30,12H31V13H30zM31,12H32V13H31zM32,12H33V13H32zM7,13H8V14H7zM8,13H9V14H8zM10,13H11V14H10zM11,13H12V14H11zM13,13H14V14H13zM15,13H16V14H15zM16,13H17V14H16zM17,13H18V14H17zM20,13H21V14H20zM21,13H22V14H21zM22,13H23V14H22zM23,13H24V14H23zM24,13H25V14H24zM25,13H26V14H25zM26,13H27V14H26zM28,13H29V14H28zM29,13H30V14H29zM30,13H31V14H30zM1,14H2V15H1zM3,14H4V15H3zM5,14H6V15H5zM6,14H7V15H6zM8,14H9V15H8zM10,14H11V15H10zM12,14H13V15H12zM13,14H14V15H13zM14,14H15V15H14zM16,14H17V15H16zM18,14H19V15H18zM19,14H20V15H19zM22,14H23V15H22zM25,14H26V15H25zM26,14H27V15H26zM27,14H28V15H27zM32,14H33V15H32zM33,14H34V15H33zM1,15H2V16H1zM3,15H4V16H3zM7,15H8V16H7zM13,15H14V16H13zM15,15H16V16H15zM16,15H17V16H16zM17,15H18V16H17zM21,15H22V16H21zM22,15H23V16H22zM23,15H24V16H23zM26,15H27V16H26zM27,15H28V16H27zM28,15H29V16H28zM32,15H33V16H32zM2,16H3V17H2zM3,16H4V17H3zM4,16H5V17H4zM6,16H7V17H6zM12,16H13V17H12zM14,16H15V17H14zM15,16H16V17H15zM16,16H17V17H16zM22,16H23V17H22zM23,16H24V17H23zM26,16H27V17H26zM27,16H28V17H27zM28,16H29V17H28zM29,16H30V17H29zM30,16H31V17H30zM31,16H32V17H31zM1,17H2V18H1zM5,17H6V18H5zM6,17H7V18H6zM7,17H8V18H7zM8,17H9V18H8zM12,17H13V18H12zM13,17H14V18H13zM14,17H15V18H14zM15,17H16V18H15zM16,17H17V18H16zM18,17H19V18H18zM19,17H20V18H19zM23,17H24V18H23zM25,17H26V18H25zM26,17H27V18H26zM28,17H29V18H28zM29,17H30V18H29zM31,17H32V18H31zM33,17H34V18H33zM1,18H2V19H1zM3,18H4V19H3zM4,18H5V19H4zM5,18H6V19H5zM6,18H7V19H6zM11,18H12V19H11zM15,18H16V19H15zM17,18H18V19H17zM19,18H20V19H19zM20,18H21V19H20zM22,18H23V19H22zM23,18H24V19H23zM24,18H25V19H24zM25,18H26V19H25zM26,18H27V19H26zM27,18H28V19H27zM28,18H29V19H28zM30,18H31V19H30zM31,18H32V19H31zM32,18H33V19H32zM33,18H34V19H33zM3,19H4V20H3zM4,19H5V20H4zM5,19H6V20H5zM6,19H7V20H6zM7,19H8V20H7zM8,19H9V20H8zM10,19H11V20H10zM12,19H13V20H12zM14,19H15V20H14zM16,19H17V20H16zM19,19H20V20H19zM21,19H22V20H21zM22,19H23V20H22zM28,19H29V20H28zM29,19H30V20H29zM31,19H32V20H31zM1,20H2V21H1zM3,20H4V21H3zM6,20H7V21H6zM8,20H9V21H8zM12,20H13V21H12zM15,20H16V21H15zM16,20H17V21H16zM17,20H18V21H17zM21,20H22V21H21zM22,20H23V21H22zM23,20H24V21H23zM24,20H25V21H24zM28,20H29V21H28zM29,20H30V21H29zM30,20H31V21H30zM31,20H32V21H31zM32,20H33V21H32zM1,21H2V22H1zM5,21H6V22H5zM7,21H8V22H7zM10,21H11V22H10zM11,21H12V22H11zM12,21H13V22H12zM13,21H14V22H13zM16,21H17V22H16zM19,21H20V22H19zM22,21H23V22H22zM25,21H26V22H25zM26,21H27V22H26zM29,21H30V22H29zM30,21H31V22H30zM32,21H33V22H32zM33,21H34V22H33zM1,22H2V23H1zM2,22H3V23H2zM4,22H5V23H4zM6,22H7V23H6zM9,22H10V23H9zM10,22H11V23H10zM11,22H12V23H11zM14,22H15V23H14zM16,22H17V23H16zM17,22H18V23H17zM18,22H19V23H18zM21,22H22V23H21zM22,22H23V23H22zM23,22H24V23H23zM26,22H27V23H26zM27,22H28V23H27zM33,22H34V23H33zM1,23H2V24H1zM3,23H4V24H3zM4,23H5V24H4zM7,23H8V24H7zM8,23H9V24H8zM9,23H10V24H9zM11,23H12V24H11zM13,23H14V24H13zM15,23H16V24H15zM18,23H19V24H18zM20,23H21V24H20zM22,23H23V24H22zM23,23H24V24H23zM26,23H27V24H26zM29,23H30V24H29zM30,23H31V24H30zM31,23H32V24H31zM32,23H33V24H32zM1,24H2V25H1zM3,24H4V25H3zM8,24H9V25H8zM9,24H10V25H9zM13,24H14V25H13zM14,24H15V25H14zM17,24H18V25H17zM20,24H21V25H20zM21,24H22V25H21zM22,24H23V25H22zM24,24H25V25H24zM25,24H26V25H25zM26,24H27V25H26zM27,24H28V25H27zM30,24H31V25H30zM31,24H32V25H31zM32,24H33V25H32zM33,24H34V25H33zM1,25H2V26H1zM3,25H4V26H3zM4,25H5V26H4zM5,25H6V26H5zM7,25H8V26H7zM9,25H10V26H9zM10,25H11V26H10zM11,25H12V26H11zM12,25H13V26H12zM17,25H18V26H17zM18,25H19V26H18zM20,25H21V26H20zM23,25H24V26H23zM25,25H26V26H25zM26,25H27V26H26zM27,25H28V26H27zM28,25H29V26H28zM29,25H30V26H29zM31,25H32V26H31zM33,25H34V26H33zM9,26H10V27H9zM10,26H11V27H10zM11,26H12V27H11zM12,26H13V27H12zM14,26H15V27H14zM17,26H18V27H17zM18,26H19V27H18zM20,26H21V27H20zM21,26H22V27H21zM23,26H24V27H23zM24,26H25V27H24zM25,26H26V27H25zM29,26H30V27H29zM31,26H32V27H31zM32,26H33V27H32zM33,26H34V27H33zM1,27H2V28H1zM2,27H3V28H2zM3,27H4V28H3zM4,27H5V28H4zM5,27H6V28H5zM6,27H7V28H6zM7,27H8V28H7zM10,27H11V28H10zM12,27H13V28H12zM13,27H14V28H13zM15,27H16V28H15zM16,27H17V28H16zM17,27H18V28H17zM18,27H19V28H18zM23,27H24V28H23zM24,27H25V28H24zM25,27H26V28H25zM27,27H28V28H27zM29,27H30V28H29zM31,27H32V28H31zM1,28H2V29H1zM7,28H8V29H7zM9,28H10V29H9zM13,28H14V29H13zM14,28H15V29H14zM16,28H17V29H16zM18,28H19V29H18zM19,28H20V29H19zM20,28H21V29H20zM24,28H25V29H24zM25,28H26V29H25zM29,28H30V29H29zM30,28H31V29H30zM31,28H32V29H31zM33,28H34V29H33zM1,29H2V30H1zM3,29H4V30H3zM4,29H5V30H4zM5,29H6V30H5zM7,29H8V30H7zM9,29H10V30H9zM11,29H12V30H11zM12,29H13V30H12zM14,29H15V30H14zM15,29H16V30H15zM16,29H17V30H16zM17,29H18V30H17zM21,29H22V30H21zM22,29H23V30H22zM23,29H24V30H23zM25,29H26V30H25zM26,29H27V30H26zM27,29H28V30H27zM28,29H29V30H28zM29,29H30V30H29zM30,29H31V30H30zM32,29H33V30H32zM1,30H2V31H1zM3,30H4V31H3zM4,30H5V31H4zM5,30H6V31H5zM7,30H8V31H7zM9,30H10V31H9zM16,30H17V31H16zM19,30H20V31H19zM22,30H23V31H22zM24,30H25V31H24zM26,30H27V31H26zM29,30H30V31H29zM30,30H31V31H30zM31,30H32V31H31zM33,30H34V31H33zM1,31H2V32H1zM3,31H4V32H3zM4,31H5V32H4zM5,31H6V32H5zM7,31H8V32H7zM9,31H10V32H9zM10,31H11V32H10zM11,31H12V32H11zM12,31H13V32H12zM13,31H14V32H13zM15,31H16V32H15zM16,31H17V32H16zM17,31H18V32H17zM18,31H19V32H18zM21,31H22V32H21zM22,31H23V32H22zM23,31H24V32H23zM24,31H25V32H24zM25,31H26V32H25zM26,31H27V32H26zM27,31H28V32H27zM28,31H29V32H28zM30,31H31V32H30zM31,31H32V32H31zM1,32H2V33H1zM7,32H8V33H7zM11,32H12V33H11zM14,32H15V33H14zM16,32H17V33H16zM22,32H23V33H22zM23,32H24V33H23zM24,32H25V33H24zM25,32H26V33H25zM27,32H28V33H27zM29,32H30V33H29zM30,32H31V33H30zM31,32H32V33H31zM1,33H2V34H1zM2,33H3V34H2zM3,33H4V34H3zM4,33H5V34H4zM5,33H6V34H5zM6,33H7V34H6zM7,33H8V34H7zM9,33H10V34H9zM10,33H11V34H10zM11,33H12V34H11zM12,33H13V34H12zM14,33H15V34H14zM15,33H16V34H15zM16,33H17V34H16zM18,33H19V34H18zM23,33H24V34H23zM24,33H25V34H24zM25,33H26V34H25zM26,33H27V34H26zM28,33H29V34H28zM31,33H32V34H31zM32,33H33V34H32z" id="qr-path" fill="#000000" fill-opacity="1" fill-rule="nonzero" stroke="none"/></svg></span><b>健腦手指操</b><span class="go">回家跟著做 ↗</span></a>
+      <div class="card top" style="--c:var(--rose);--fs:26px;flex:0 0 220px"><div class="t">帶領小提醒</div><div class="d">兩手同時比，錯了笑一笑<br>每天 2 分鐘</div></div>
+    </div>
+  </div>
+  <p class="src">鍾孟修 職能治療師 YouTube 頻道〈健腦手指操〉，1 分 51 秒。</p>
+</section>
 <section class="slide sun" data-title="中場休息">
   <div class="kick">14:50</div>
   <h1 style="font-size:120px">中場休息 <span class="num" style="color:var(--cobalt2)">10</span> 分鐘</h1>
-  <div class="fill" style="align-items:center;gap:60px">
+  <div class="split"><div class="pic ai"><img src="media/ai/s44_tea.jpg" alt=""></div><div class="fill stk" style="align-items:center;gap:60px">
     <p class="lead" style="color:var(--ink);font-size:52px;flex:1;line-height:1.6">喝一口茶、上個廁所、<br>跟旁邊的人說說：剛剛哪個動作最好玩？</p>
     <div class="timer" style="flex-direction:column"><div class="tdisp" id="brk">10:00</div><button class="btn" id="brkGo">開始倒數</button></div>
-  </div>
+  </div></div>
 </section>
 
 <section class="slide" data-title="超慢跑與猿猴式超慢跑">
@@ -857,11 +919,11 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide" data-title="要進步，就要有一點挑戰">
   <div class="kick">先求有，再求好</div>
   <h2>要進步，就要<em>有一點挑戰</em></h2>
-  <div class="g3">
+  <div class="split"><div class="pic ai"><img src="media/ai/s52_progress.jpg" alt=""></div><div class="g3 stk">
     <div class="card top" style="--fs:32px"><div class="t">時間慢慢拉長</div><div class="d">15 分鐘 → 20 分鐘<br>走 5 分鐘就喘？<br>分成幾段也可以</div></div>
     <div class="card top" style="--c:var(--rose);--fs:32px"><div class="t">重量慢慢增加</div><div class="d">彈力帶換緊一點<br>坐到站多做幾下<br>大腿有力，膝蓋更舒服</div></div>
     <div class="card top" style="--c:#c98a12;--fs:32px"><div class="t">一直做會的</div><div class="d">很安全，但<br>進步比較慢<br>每週加一點點</div></div>
-  </div>
+  </div></div>
   <p class="src">出處：健腦下午茶 第六集〈身體運動〉，鍾孟修 × 陳俊佑 社工主任</p>
 </section>
 
@@ -896,11 +958,11 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide" data-title="避免挫折與受傷">
   <div class="kick">剛剛好的挑戰</div>
   <h2>不挫折、不受傷，<em>三個原則</em></h2>
-  <div class="g3">
+  <div class="split"><div class="pic ai"><img src="media/ai/s56_safe.jpg" alt=""></div><div class="g3 stk">
     <div class="card" style="--fs:32px"><div class="ic">1</div><div class="t">安全第一</div><div class="d">椅子靠牆、地面淨空<br>穿止滑鞋、燈要夠亮</div></div>
     <div class="card" style="--c:var(--rose);--fs:32px"><div class="ic">2</div><div class="t">循序漸進</div><div class="d">今天做得到的<br>明天多一點點</div></div>
     <div class="card" style="--c:#c98a12;--fs:32px"><div class="ic">3</div><div class="t">適度挑戰</div><div class="d">做得到、有點難<br>做錯就笑一笑、退一級</div></div>
-  </div>
+  </div></div>
 </section>
 
 <section class="slide" data-title="走路很無聊，所以要有目的地">
@@ -917,10 +979,10 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
 <section class="slide sun" data-title="從他想做的事出發">
   <div class="kick">讓他願意一直動</div>
   <h2>從<em>他想做的事</em>出發</h2>
-  <div class="fill" style="align-items:center;gap:50px">
+  <div class="split"><div class="pic ai"><img src="media/ai/s58_hobby.jpg" alt=""></div><div class="fill stk" style="align-items:center;gap:50px">
     <div class="bubble" style="flex:1.3">「爸，你不是想回老家看看嗎？我們每天走一走，腳有力就帶你回去。」</div>
     <div class="card" style="flex:1;align-self:stretch;--fs:34px"><div class="t">家人可以這樣做</div><ul><li>給選擇：要走路還是跳舞？</li><li>一起做，不只在旁邊看</li><li>做完說：「你今天好棒」</li><li>家人要上班，就請居服員陪</li></ul></div>
-  </div>
+  </div></div>
 </section>
 
 <section class="slide" data-title="回家菜單：每天 10 分鐘">
@@ -938,6 +1000,18 @@ h2 em{font-style:normal;color:var(--cobalt)}.blue h2 em{color:var(--sun)}.sun h2
   <p class="src" style="font-size:22px">點一下那一天就會打勾。每年記得：耳鼻喉科聽力、眼科、成人健檢的 LDL。</p>
 </section>
 
+<section class="slide blue" data-title="迷思破解 1">
+  <div class="kick">迷思破解｜先舉手：○ 還是 ✗？</div>
+  <h2>這些說法，<em>對不對？</em></h2>
+  <div class="qz two" style="grid-template-columns:repeat(2,1fr);grid-template-rows:1fr 1fr;--qf:44px;--qa:30px"><div class="qc myth"><div class="q">年紀大了，不能做重量訓練。</div><div class="a">✗ 錯！重量訓練能改善長輩的認知，認知退化的長輩也有效。</div><button class="btn alt" data-qa>看答案</button></div><div class="qc myth"><div class="q">玩大腦訓練 App，就能預防失智。</div><div class="a">✗ 錯！剛練完會小進步，但一年後就看不到效果。</div><button class="btn alt" data-qa>看答案</button></div><div class="qc myth"><div class="q">一定要走到一萬步才有用。</div><div class="a">✗ 錯！每天約 3,800 步，失智風險就少約 1/4。</div><button class="btn alt" data-qa>看答案</button></div><div class="qc myth"><div class="q">運動要一次做滿 30 分鐘才算。</div><div class="a">✗ 錯！做一點也比不做好，分段累積就算。</div><button class="btn alt" data-qa>看答案</button></div></div>
+  <p class="src">Coelho-Junior 等，2022，Aging Ment Health；Gates 等，2020，Cochrane；del Pozo Cruz 等，2022，JAMA Neurol；Bull 等，2020，Br J Sports Med（WHO）。</p>
+</section>
+<section class="slide blue" data-title="迷思破解 2">
+  <div class="kick">迷思破解｜先舉手：○ 還是 ✗？</div>
+  <h2>再來三題，<em>對不對？</em></h2>
+  <div class="qz" style="--qf:52px;--qa:36px"><div class="qc myth"><div class="q">慢跑一定會傷膝蓋。</div><div class="a">✗ 不一定！跑完軟骨變化小而短暫；膝蓋已經痛，先問醫師。</div><button class="btn alt" data-qa>看答案</button></div><div class="qc myth"><div class="q">失智了，最好少動，免得跌倒。</div><div class="a">✗ 錯！運動讓平衡變好、自理進步；有人陪著做就好。</div><button class="btn alt" data-qa>看答案</button></div><div class="qc myth"><div class="q">做家事、跳舞，也算在顧大腦。</div><div class="a">○ 對！常做家事的人失智風險較低，跳舞也能提升認知。</div><button class="btn alt" data-qa>看答案</button></div></div>
+  <p class="src">Coburn 等，2023，Osteoarthritis Cartilage（證據有限、非長者研究）；Yan 等，2023；Racey 等，2021；Zhu 等，2022；Hewston 等，2021。</p>
+</section>
 <section class="slide blue" data-title="快問快答">
   <div class="kick">快問快答</div>
   <h2>考考大家，<em>答對有掌聲</em></h2>
@@ -1021,13 +1095,32 @@ document.fonts&&document.fonts.ready.then(()=>fitSlide(S[cur]));
 
 const zoom=document.getElementById('zoom'),zin=document.getElementById('zin'),ov=document.getElementById('ov');
 let zc=null;
-function openZoom(c){zc=c;zin.innerHTML='';[...c.children].forEach(x=>zin.appendChild(x.cloneNode(true)));
+function openZoom(c){if(!c.matches('.card'))return openClone(c);zin.classList.remove('cl');zc=c;zin.innerHTML='';[...c.children].forEach(x=>zin.appendChild(x.cloneNode(true)));
   zin.style.setProperty('--c',getComputedStyle(c).getPropertyValue('--c')||'var(--cobalt)');zoom.classList.add('on');
   zin.style.setProperty('--fs','40px');let lo=30,hi=110;const ok=()=>zin.scrollHeight<=zin.clientHeight+1&&zin.scrollWidth<=zin.clientWidth+1;
   for(let i=0;i<10;i++){const m=(lo+hi)/2;zin.style.setProperty('--fs',m+'px');ok()?lo=m:hi=m;}zin.style.setProperty('--fs',lo+'px');}
 function closeZoom(){zoom.classList.remove('on');zc=null;}
-function stepZoom(d){const cs=[...S[cur].querySelectorAll('.card')];const k=cs.indexOf(zc)+d;if(cs[k])openZoom(cs[k]);}
-stage.addEventListener('click',e=>{const c=e.target.closest('.card');if(c&&!zoom.contains(c)&&!e.target.closest('a,button'))openZoom(c);});
+const ZSEL='.card,.lead,.rule,.bubble,.step,.lv .h,.lovecard,.qc,.day,.cell,.menu,.risk,.bars,.callbox,.pcard,.myth';
+const ZCLICK='.card,.lead,.rule,.bubble,.step,.lv .h,.menu,.risk,.bars';
+function zItems(){return [...S[cur].querySelectorAll(ZSEL)].filter(x=>!x.parentElement.closest(ZSEL)||x.matches('.card'));}
+function openClone(c){zc=c;zin.classList.add('cl');zin.innerHTML='';zoom.classList.add('on');
+  if(c.matches('.lead,.rule,.bubble,.lv .h')){zin.classList.remove('cl');zin.innerHTML='<div class="zt">'+c.innerHTML+'</div>';zoom.classList.add('on');zin.style.setProperty('--fs','40px');let lo=30,hi=120;const ok=()=>zin.scrollHeight<=zin.clientHeight+1&&zin.scrollWidth<=zin.clientWidth+1;for(let i=0;i<10;i++){const m=(lo+hi)/2;zin.style.setProperty('--fs',m+'px');ok()?lo=m:hi=m;}zin.style.setProperty('--fs',lo+'px');return;}
+  const pc=c.parentElement,w=document.createElement('div');w.className=(pc.matches('.slide')?'':pc.className.replace(/\bon\b/,''))+' zw';const k=c.cloneNode(true);
+  Object.assign(k.style,{width:c.offsetWidth+'px',height:c.offsetHeight+'px',position:'relative',left:'auto',top:'auto',transform:'none',animation:'none',margin:'0'});
+  w.appendChild(k);zin.appendChild(w);
+  const sc=Math.min((zin.clientWidth-60)/c.offsetWidth,(zin.clientHeight-60)/c.offsetHeight,3.2);
+  Object.assign(w.style,{width:c.offsetWidth+'px',height:c.offsetHeight+'px',transform:'scale('+sc+')'});}
+function stepZoom(d){const cs=zItems();const k=cs.indexOf(zc)+d;if(cs[k])openZoom(cs[k]);}
+let lp=null,lpFired=false,lpX=0,lpY=0;
+const unhold=()=>{clearTimeout(lp);document.querySelectorAll('.zhold').forEach(x=>x.classList.remove('zhold'));};
+stage.addEventListener('pointerdown',e=>{if(zoom.contains(e.target))return;const c=e.target.closest(ZSEL);if(!c||e.target.closest('a,button'))return;
+  lpFired=false;lpX=e.clientX;lpY=e.clientY;c.classList.add('zhold');clearTimeout(lp);lp=setTimeout(()=>{lpFired=true;c.classList.remove('zhold');openZoom(c);},450);});
+['pointerup','pointercancel','pointerleave'].forEach(t=>stage.addEventListener(t,unhold));
+stage.addEventListener('pointermove',e=>{if(Math.hypot(e.clientX-lpX,e.clientY-lpY)>12)unhold();});
+stage.addEventListener('click',e=>{if(lpFired){lpFired=false;e.stopPropagation();e.preventDefault();}},true);
+stage.addEventListener('contextmenu',e=>{if(e.target.closest(ZSEL))e.preventDefault();});
+stage.addEventListener('click',e=>{const c=e.target.closest(ZCLICK);if(c&&!zoom.contains(c)&&!e.target.closest('a,button'))openZoom(c);});
+
 zoom.addEventListener('click',closeZoom);
 function toggleOv(){if(ov.classList.toggle('on')){ov.innerHTML=S.map((s,i)=>`<button data-i="${i}" class="${i===cur?'cur':''}"><b>${i+1}</b>${s.dataset.title}</button>`).join('');}}
 ov.addEventListener('click',e=>{const b=e.target.closest('button');if(b){ov.classList.remove('on');go(+b.dataset.i);}});
