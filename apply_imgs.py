@@ -10,13 +10,40 @@ s = s.replace('media/book.png" alt="《讓你健康不失智的體智能》書�
 s = s.replace('media/book.jpg" alt="《讓你健康不失智的體智能》書封" style="position:relative;height:640px;border-radius:6px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(-3deg)',
               'media/book-cover.jpg" alt="《讓你健康不失智的體智能》書封" class="bookimg" style="position:relative')
 
-SEC = {6: 's06_icebreak', 11: 's11_prevent', 21: 's21_cogni', 36: 's36_class', 54: 's54_together'}
-SPLIT = {14: 's14_hearing', 15: 's15_hearaid', 16: 's16_vessel', 17: 's17_food', 18: 's18_vision',
-         19: 's19_eyecare', 20: 's20_life', 26: 's26_brisk', 28: 's28_farmer', 29: 's29_chores',
-         53: 's53_rest', 55: 's55_chat', 57: 's57_goal',
-         5: 's05_safety', 22: 's22_cogni', 24: 's24_brain', 33: 's33_types', 34: 's34_load',
-         35: 's35_handmouth', 40: 's40_limbs', 44: 's44_tea', 52: 's52_progress', 56: 's56_safe', 58: 's58_hobby'}
-STICK = {27: 's32_dual'}
+# 破冰加入〈消失的景點〉
+s = s.replace('<div class="kick">破冰 3｜約 5 分鐘</div>', '<div class="kick">破冰 4｜約 5 分鐘</div>', 1)
+s = s.replace('data-title="破冰 3：台灣金曲猜歌"', 'data-title="破冰 4：台灣金曲猜歌"', 1)
+s = s.replace('data-title="開胃小點：破冰三部曲"', 'data-title="開胃小點：破冰四部曲"', 1)
+s = s.replace('猜歌星 → 猜商品 → 猜老歌。', '猜歌星 → 猜商品 → 猜景點 → 猜老歌。', 1)
+s = s.replace('<small>猜歌星、消失的商品、猜老歌</small>', '<small>猜歌星、消失的商品、消失的景點、猜老歌</small>', 1)
+_lp = """<section class="slide" data-title="破冰 3：消失的景點">
+  <div class="kick">破冰 3｜約 5 分鐘</div>
+  <h2>消失的景點：<em>你去過嗎？</em></h2>
+  <div class="game">
+    <div class="card" style="--c:var(--cobalt);--fs:34px"><div class="t">怎麼玩</div><ol><li>先看一張老照片</li><li>猜不出來？再給一個提示</li><li>三選一，猜對了看當年的影像</li></ol><div class="d" style="color:var(--rose);font-weight:700">接著聊：你那時候跟誰去？去做什麼？</div></div>
+    <a class="lk big" href="https://mattsue1003.github.io/taiwan-lost-places/" target="_blank" rel="noopener"><span class="qr">{{QR:https://mattsue1003.github.io/taiwan-lost-places/}}</span><b>消失的景點 猜猜看</b><span class="go">開始玩 ↗</span></a>
+  </div>
+</section>
+"""
+_k = s.index('<section class="slide" data-title="破冰 4：台灣金曲猜歌">')
+s = s[:_k] + _lp + s[_k:]
+
+# 破冰 4 加〈鄧雨賢金曲〉
+_old4 = """<div class="card" style="--c:#c98a12;--fs:34px"><div class="t">怎麼玩</div><ol><li>選年代：國語或台語老歌</li><li>聽一小段，大家搶答歌名</li><li>猜到了，跟著拍手唱一段</li></ol><div class="d" style="color:var(--rose);font-weight:700">唱歌也是體智：記歌詞＋跟拍子</div></div>
+    <a class="lk big" href="https://mattsue1003.github.io/pop-song-guess/" target="_blank" rel="noopener"><span class="qr">{{QR:https://mattsue1003.github.io/pop-song-guess/}}</span><b>台灣金曲猜歌</b><span class="go">開始玩 ↗</span></a>"""
+assert _old4 in s
+s = s.replace('<h2>聽前奏，<em>猜老歌</em></h2>\n  <div class="game">', '<h2>聽前奏，<em>猜老歌</em></h2>\n  <div class="game" style="grid-template-columns:1fr 330px 330px;gap:26px">', 1)
+s = s.replace(_old4, """<div class="card" style="--c:#c98a12;--fs:32px"><div class="t">怎麼玩</div><ol><li>選一個：年代金曲，或鄧雨賢名曲</li><li>聽前奏，大家搶答歌名</li><li>猜到了，跟著拍手唱一段</li></ol><div class="d" style="color:var(--rose);font-weight:700">唱歌也是體智：記歌詞＋跟拍子</div></div>
+    <a class="lk big" href="https://mattsue1003.github.io/pop-song-guess/" target="_blank" rel="noopener"><span class="qr" style="width:240px;height:240px">{{QR:https://mattsue1003.github.io/pop-song-guess/}}</span><b>台灣金曲猜歌<br><small style="font-size:22px;font-weight:400">國台語 各年代 300 首</small></b><span class="go">開始玩 ↗</span></a>
+    <a class="lk big" href="https://mattsue1003.github.io/teng-yuhsien-songs/" target="_blank" rel="noopener"><span class="qr" style="width:240px;height:240px">{{QR:https://mattsue1003.github.io/teng-yuhsien-songs/}}</span><b>鄧雨賢金曲<br><small style="font-size:22px;font-weight:400">〈望春風〉等 20 首</small></b><span class="go">開始玩 ↗</span></a>""", 1)
+
+SEC = {6: 's06_icebreak', 12: 's11_prevent', 22: 's21_cogni', 37: 's36_class', 55: 's54_together'}
+SPLIT = {15: 's14_hearing', 16: 's15_hearaid', 17: 's16_vessel', 18: 's17_food', 19: 's18_vision',
+         20: 's19_eyecare', 21: 's20_life', 27: 's26_brisk', 29: 's28_farmer', 30: 's29_chores',
+         54: 's53_rest', 56: 's55_chat', 58: 's57_goal',
+         5: 's05_safety', 23: 's22_cogni', 25: 's24_brain', 34: 's33_types', 35: 's34_load',
+         36: 's35_handmouth', 41: 's40_limbs', 45: 's44_tea', 53: 's52_progress', 57: 's56_safe', 59: 's58_hobby'}
+STICK = {28: 's32_dual'}
 ALT = {}
 
 def block_end(t, i):
@@ -109,7 +136,7 @@ FINGER = """<section class="slide" data-title="跟著影片做：健腦手指操
   <p class="src">鍾孟修 職能治療師 YouTube 頻道〈健腦手指操〉，1 分 51 秒。</p>
 </section>
 """
-slides.insert(43, FINGER)
+slides.insert(next(i for i, x in enumerate(slides) if 'data-title="中場休息"' in x), FINGER)
 
 import sys; sys.path.insert(0, 'tools'); from new_slides import RESEARCH, MYTHS
 _qi = next(i for i, x in enumerate(slides) if 'data-title="快問快答"' in x)
