@@ -144,6 +144,21 @@ slides[_qi:_qi] = MYTHS
 _ri = next(i for i, x in enumerate(slides) if 'data-title="第三道' in x)
 slides[_ri:_ri] = RESEARCH
 
+BEAT = """<section class="slide" data-title="背景節拍：踏步＋肌力">
+  <div class="kick">一起動｜跟著鼓聲做</div>
+  <h2>跟著鼓聲，<em>踏步＋肌力</em></h2>
+  <div class="game" style="grid-template-columns:1fr 420px">
+    <div class="vid" style="background:#000 url(media/bgmusic.jpg) center/cover"><iframe src="https://www.youtube-nocookie.com/embed/Yyd5VYJXjw8?rel=0&amp;playsinline=1&amp;loop=1&amp;playlist=Yyd5VYJXjw8" title="120 BPM 鼓聲節拍" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="width:100%;height:100%;border:0;display:block"></iframe></div>
+    <div style="display:flex;flex-direction:column;gap:16px;min-height:0">
+      <div class="card top" style="--c:var(--rose);--fs:26px;flex:1"><div class="t">怎麼跟</div><div class="d"><b>踏步</b>：一拍踏一下<br><b>坐站</b>：4 拍坐下、4 拍站起<br><b>彈力帶</b>：2 拍拉開、2 拍放回<br>每 8 拍，喊「換」</div></div>
+      <a class="lk" style="flex:none;flex-direction:row;gap:18px" href="https://www.youtube.com/watch?v=Yyd5VYJXjw8" target="_blank" rel="noopener"><span class="qr" style="width:120px;height:120px">{{QR:https://www.youtube.com/watch?v=Yyd5VYJXjw8}}</span><span style="display:flex;flex-direction:column;gap:10px;align-items:center"><b>120 BPM 鼓聲</b><span class="go">回家也能放 ↗</span></span></a>
+    </div>
+  </div>
+  <p class="src">背景音樂：Drum Beat Factory〈120 BPM Rock Drum Beat〉，10 分鐘，簡報內循環播放。太快就先「兩拍踏一下」。</p>
+</section>
+"""
+slides.insert(next(i for i, x in enumerate(slides) if 'data-title="自己選難度"' in x), BEAT)
+
 _out = head + ''.join(slides)
 _out = _out.replace('class="bookimg" style="position:relative">', 'class="bookimg" style="position:relative">\n    <div class="bookcap">鍾孟修 著《讓你健康不失智的體智能》<small>今天講座內容的完整版，都在這本書裡</small></div>', 1)
 open('src.html', 'w', encoding='utf-8').write(_out)
